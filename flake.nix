@@ -8,7 +8,7 @@
     flake-utils.lib.eachDefaultSystem (system:
       let
         pkgs = import nixpkgs { inherit system; };
-        pythonPkgs = import ./python/flake.nix { inherit pkgs system; };
+        pythonPkgs = import ./python/default.nix { inherit pkgs system; };
       in {
         packages = {
           python = pythonPkgs.packages;
